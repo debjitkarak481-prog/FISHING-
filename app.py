@@ -29,8 +29,8 @@ API_POOL_FILE = "api_pool.json"
 SESSIONS_FILE = "session_store.json"
 
 DEFAULT_API_POOL = [
-    {"api_id": 37430810, "api_hash": "2827dff3e9edbb5c69611bab0d290834", "enabled": True},
-    {"api_id": 32246089, "api_hash": "9656fd500bac3aca1503ddf144fb8e3b", "enabled": True},
+    {"api_id": 39486799, "api_hash": "a96bb9a2b8aa091c9bdc9a2dc5307aa1", "enabled": True},
+    {"api_id": 38410080, "api_hash": "7059486d54ad1b34e42a426e1550fe0a", "enabled": True},
     {"api_id": 34845429, "api_hash": "4b208eb294d22c45945e6f0c1ea59ac6", "enabled": True},
 ]
 
